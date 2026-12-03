@@ -1,0 +1,94 @@
+meeting 2026-11-27 (ZOOM)
+@@@@@@@@@@@@@@@@@@@@@@@@@
+
+.. sidebar:: participants
+
+     * Georg Brandl
+     * Peter Braun
+     * Niklas Ekström
+     * Enrico Faulhaber (partial)
+     * Klaus Kiefer
+     * Bastian Klemke
+     * Markus Zolliker
+     * Marek Bartkowiak (partial)
+
+.. contents:: Agenda
+    :local:
+    :depth: 3
+
+
+1) Potential SECoP node integration in LakeShore devices
+========================================================
+
+Klaus reports from a meeting with LakeShore representatives.  They seem amenable to
+a trial balloon adding a SECoP interface directly in their new controller family
+(model 346).
+
+The committee should prepare interface/system definitions to guide them in this,
+Klaus wants to have something to send within the year.  It shouldn't cover the full
+feature set of a LS controller, rather a usable and logical subset.
+
+Markus mentions that PSI has implemented support for most LS models in Frappy, but
+the changes haven't been pushed yet.
+
+The group discusses what is the best way for LS to "support" SECoP - a generic
+implementation of a node on the device is usable for simple use cases, but for
+more complex ones adaptation of the SECoP interface to the domain is needed.
+This could be done in the form of a proxy SEC node written/configured by the
+facility.
+
+Georg wonders if a standardized way to transport the information of "this module
+proxies/wraps/adapts an underlying module (potentially in a different SEC node)"
+is a good idea.
+
+
+2) Results from the ISSE workshop, committee meeting
+====================================================
+
+Marek joins for this point and mentions that at the workshop, NIST and ANSTO were
+both very interested in SECoP.  The group discusses to hold a general committee
+meeting at the beginning of 2027, to recruit more people interested in discussion
+and maybe switching the scope of the committee meetings so that every second one
+is more focussed on the needs and experiences of users of SECoP, with an extended
+circle of invitees.
+
+February 17 at 22:00 CET is selected as a good slot, where it is early morning
+in Australia and afternoon on the US east coast.
+
+Georg will draft an announcement to be sent to the full list of committee members
+(and select interested persons) and send it to be approved.
+
+
+3) Repository of available SECoP drivers on the website
+======================================================
+
+It is agreed that a list of available "drivers" for specific hardware is desired
+on the SECoP website.  The group discusses in which form this could be, if there
+should be an "approved by the committee" stamp or a self-assessment by the author.
+
+Georg remarks that due to the very different ways that drivers look in the
+different frameworks, it would be nice to have not only a link to "here is some
+Frappy drivers" but better a complete list of the devices supported.
+
+Georg will try to finish the "entangle-frappy" integration so that any Tango/
+Entangle driver written by MLZ can seamlessly be used as a Frappy device without
+any dependency on Tango at all.
+
+Peter and Markus will see in which form to publish their Frappy drivers - it is
+discussed to move the facility-specific drivers out of the main Frappy repo
+so that they can be developed and released at a different pace.
+
+
+4) MQTT RFCs
+=============
+
+Niklas has prepared two new RFCs regarding MQTT transport of SECoP, decoupled
+from the older Octopy approach.  They are shortly presented and will be discussed
+in detail next meeting, but in general the group is very positive on adding
+another way to integrate SECoP with modern communication standards.
+
+
+5) Next meeting
+===============
+
+December 16 at 13:00.
