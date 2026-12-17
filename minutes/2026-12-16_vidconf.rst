@@ -1,0 +1,82 @@
+meeting 2026-12-16 (ZOOM)
+@@@@@@@@@@@@@@@@@@@@@@@@@
+
+.. sidebar:: participants
+
+     * Georg Brandl
+     * Peter Braun
+     * Niklas Ekström
+     * Enrico Faulhaber
+     * Klaus Kiefer
+     * Markus Zolliker
+
+.. contents:: Agenda
+    :local:
+    :depth: 3
+
+
+1) Approval of minutes
+======================
+
+The minutes of the last vidconf (2026-11-27) approved.
+It is agreed to not send them via e-Mail, but use a pull request instead.
+
+
+2) Invitation for the february meeting
+======================================
+
+Georg proposed a draft for invitation letter to be send to the ISSE/SECoP members to invite them to the february meeting.
+
+The proposed draft was accepted with a minor rewording improvement suggested by Klaus.
+
+
+3) Lakeshore and Temperature controller
+=======================================
+
+No Progress to report due to the busy end-of-year schedule.
+
+
+4) MQTT proposal by Niklas
+==========================
+
+See RFCs:
+
+https://github.com/nicke77/SECoP/blob/master/rfcs/RFC-108-mqtt-structure.rst
+https://github.com/nicke77/SECoP/blob/master/rfcs/RFC-109-json-path.rst
+
+A minor clarification question from Georg about how the result of a command call will be returned gets answered. A rewording of the relevant section is advised.
+A minor clarification discussion follows.
+
+main topics:
+
+- where to report the descriptive metadata, how to generate from generic MQTT devices
+- how to react if a standard MQTT device does not deliver all the required entries (especially `status`): treat as a constant 'OK' value, or describe it as a constant in the structure report
+- currently the missing data is provided by some python script
+- where/how to find the structure report when freshly connecting to a mqtt broker
+
+As a result, Niklas will do some rewording of rfc 108.
+
+
+4) AoB
+======
+
+Peter showcases his current state of the successor of the SHALL libraries, called MUST (written in rust).
+It comes with a TUI and provides the same C-interface for embedding as the SHALL libraries.
+The application to a 'battery hotel' combining several potentiostats, pressure and temperature controllers and a bunch of sensors was quite impressive.
+He found some problems when combining several dozens to hundreds of modules and model them as systems and subsystems, since the all have to be proxied to from the same SEC-node providing the system/substem definitions.
+
+A discussion about reading slices of acquired date follows.
+The use case of Peter seems more like a time-series, in contrast to the 'spectrogram' which was in mind when defining the acquisition modules.
+It seems we need a more general way of handling this.
+For now, using a custom command to read slices of the time series (indexed by integers) is acceptable.
+
+Markus points out, that collecting data into a time series is typically the job of an ECS.
+Klaus discusses the idea of some burst-mode to transfer data bunched.
+Niklas proposes a side-channel which gives you (time) averaged readings, so for user display it doesn't need to read the whole datablock.
+Enno indicate that we may extend the specifier to include indices or give the get_data command an (optional) pair of indices.
+
+
+5) Next regular Meeting Date
+============================
+
+27th of January (2027), 13:00
