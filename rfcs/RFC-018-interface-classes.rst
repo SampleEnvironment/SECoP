@@ -1,5 +1,5 @@
 - Feature: Interface Classes
-- Status: Open
+- Status: Obsolete
 - Submit Date: 2018-01-30
 - Authors: SECoP committee
 - Type: Issue
@@ -11,6 +11,9 @@ Summary
 
 How to describe more specific kinds of modules without ending up with a huge
 number of interface classes?
+
+This issue is superseded by :ref:`rfc-027`, which collects the proposals for
+additional interface classes.
 
 
 Issue text
