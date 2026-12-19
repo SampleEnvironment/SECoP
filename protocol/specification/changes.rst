@@ -15,7 +15,7 @@ versions.
 Version 2.0
 -----------
 
-This version is in the process of being finalized.
+This version was released in 2026.
 
 .. rubric:: Breaking changes
 
