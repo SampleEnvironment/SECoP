@@ -46,6 +46,9 @@ loss of functionality.
 - Machine readable definition of specification entities has been specified
   (:ref:`rfc-102` and :ref:`rfc-103`).
 
+- :ref:`Systems <systems>` have been specified as collections of modules that
+  work together with defined semantics (:ref:`rfc-104`).
+
 - The optional `check`/`checked` messages have been added, as well as the
   `checkable` accessible property (:issue:`075 New messages check and checked`).
 
