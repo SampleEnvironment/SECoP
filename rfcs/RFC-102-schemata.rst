@@ -1,5 +1,5 @@
 - Feature: Schema Definitions and Repository
-- Status: Open
+- Status: Final
 - Submit Date: 2024-06-18
 - Authors: Alexander Zaft <a.zaft@fz-juelich.de>, Enrico Faulhaber
   <enrico.faulhaber@frm2.tum.de>, Georg Brandl <g.brandl@fz-juelich.de>

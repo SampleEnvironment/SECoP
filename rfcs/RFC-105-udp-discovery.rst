@@ -5,7 +5,7 @@
   Alexander Zaft <a.zaft@fz-juelich.de>
 - Type: Wire
 - PR: https://github.com/SampleEnvironment/SECoP/pull/28
-- Version: 1.1
+- Version: 2.0
 
 Summary
 =======

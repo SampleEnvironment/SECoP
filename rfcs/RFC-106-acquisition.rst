@@ -1,5 +1,5 @@
 - Feature: Acquisition interface classes
-- Status: Accepted
+- Status: Final
 - Submit Date: 2025-02-12
 - Authors: Georg Brandl <g.brandl@fz-juelich.de>
 - Type: Modules
