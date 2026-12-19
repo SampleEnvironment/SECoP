@@ -1,6 +1,6 @@
 - Feature: Module Meaning
 - Status: Final
-- Submit Date: 2018-02-13
+- Submit Date: 2018-01-30
 - Authors: SECoP committee
 - Type: Issue
 - PR:
